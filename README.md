@@ -8,6 +8,7 @@ My personal portfolio, and the place I'm learning to build websites by vibecodin
 |------|--------------|
 | `index.html` | The content: words, sections, links |
 | `style.css` | The look: colors, fonts, spacing (colors are at the top) |
+| `script.js` | The behavior: mobile menu, contact form, footer year |
 
 ## Vibecoding: how to change things
 
